@@ -112,3 +112,25 @@
   padding: 20px 24px 0;
   overflow-wrap: anywhere;
 }
+
+.projects {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px 18px;
+  margin-bottom: 20px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.projects a {
+  color: inherit;
+  text-underline-offset: 4px;
+}
+
+.projects a:focus-visible {
+  outline-color: white;
+}

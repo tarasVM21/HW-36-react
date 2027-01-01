@@ -28,6 +28,12 @@ export const App = () => {
     <main className={css.container}>
       <div className={css.card}>
         <header className={css.header}>
+          <nav className={css.projects} aria-label="Coursework">
+            <a href="https://tarasvm21.github.io/HW-19-js/#group1">
+              ← All projects
+            </a>
+            <span>HW 36 · Selectors</span>
+          </nav>
           <h1 className={css.title}>Phonebook</h1>
 
           <p className={css.description}>

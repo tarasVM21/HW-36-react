@@ -1,6 +1,6 @@
 # Книга контактів · 36
 
-[Відкрити на GitHub Pages](https://tarasvm21.github.io/HW-36-react/)
+[Відкрити на GitHub Pages](https://tarasvm21.github.io/HW-36-react/) · [Усі роботи з React](https://tarasvm21.github.io/HW-19-js/#group1)
 
 Селектори повертають список, стан завантаження та помилку. Фільтрація за іменем або номером мемоізована.
 
