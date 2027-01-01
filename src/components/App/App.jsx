@@ -28,12 +28,6 @@ export const App = () => {
     <main className={css.container}>
       <div className={css.card}>
         <header className={css.header}>
-          <a
-            className={css.github}
-            href="https://github.com/tarasVM21/HW-36-react"
-          >
-            GitHub
-          </a>
           <h1 className={css.title}>Phonebook</h1>
 
           <p className={css.description}>
