@@ -1,6 +1,9 @@
 # Книга контактів · 36
 
-[Відкрити на GitHub Pages](https://tarasvm21.github.io/HW-36-react/) · [Усі роботи з React](https://tarasvm21.github.io/HW-19-js/#group1)
+[GitHub Pages](https://tarasvm21.github.io/HW-36-react/)
+
+<details>
+<summary>Про роботу та запуск</summary>
 
 Селектори повертають список, стан завантаження та помилку. Фільтрація за іменем або номером мемоізована.
 
@@ -19,3 +22,5 @@ Redux Toolkit створює три асинхронні операції чер
 - `npm run pages` оновлює статичну збірку в `docs`. Для публікації закоміть зміни в main.
 
 Проєкт продовжує попередні вправи на основі [React Homework Template](https://github.com/goitacademy/react-homework-template).
+
+</details>

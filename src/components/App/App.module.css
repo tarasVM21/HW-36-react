@@ -113,24 +113,25 @@
   overflow-wrap: anywhere;
 }
 
-.projects {
+.github {
   position: relative;
   z-index: 1;
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  align-items: center;
-  gap: 8px 18px;
-  margin-bottom: 20px;
-  font-size: 14px;
-  font-weight: 600;
-}
-
-.projects a {
+  float: right;
+  padding: 8px 0 8px 12px;
   color: inherit;
+  font-size: 15px;
+  font-weight: 600;
   text-underline-offset: 4px;
 }
 
-.projects a:focus-visible {
+.github:focus-visible {
   outline-color: white;
+}
+
+@media (max-width: 360px) {
+  .github {
+    float: none;
+    display: inline-block;
+    padding: 0 0 12px;
+  }
 }

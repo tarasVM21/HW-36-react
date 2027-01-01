@@ -1,11 +1,11 @@
 {
   "files": {
-    "main.css": "/HW-36-react/static/css/main.51593bc6.css",
-    "main.js": "/HW-36-react/static/js/main.a85186b5.js",
+    "main.css": "/HW-36-react/static/css/main.b9ecc218.css",
+    "main.js": "/HW-36-react/static/js/main.aead36d2.js",
     "index.html": "/HW-36-react/index.html"
   },
   "entrypoints": [
-    "static/css/main.51593bc6.css",
-    "static/js/main.a85186b5.js"
+    "static/css/main.b9ecc218.css",
+    "static/js/main.aead36d2.js"
   ]
 }
